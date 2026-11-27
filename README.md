@@ -25,7 +25,7 @@ I’m Robert. I design and build software. Some of my favorite projects started 
       <a href="https://github.com/rbnmssno/Dockling/releases/latest"><b>Get Dockling ↗</b></a> · <a href="https://github.com/rbnmssno/Dockling/blob/main/docs/demo.gif">Watch the demo</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/rbnmssno/Timewick-2FA"><img src="images/timewick-card.webp" width="100%" alt="Three accounts and their expiring sign-in codes in Timewick’s translucent window"></a>
+      <a href="https://github.com/rbnmssno/Timewick-2FA"><picture><source media="(prefers-color-scheme: dark)" srcset="images/timewick-card.webp"><img src="images/timewick-card-light.webp" width="100%" alt="Three accounts and their expiring sign-in codes in Timewick’s translucent window"></picture></a>
       <h3><a href="https://github.com/rbnmssno/Timewick-2FA">Timewick 2FA</a></h3>
       <p>Scan a Google Authenticator transfer QR and click a code to copy it. Your keys stay on your Mac, ready to use offline.</p>
       <a href="https://github.com/rbnmssno/Timewick-2FA/releases/latest"><b>Get Timewick ↗</b></a>
