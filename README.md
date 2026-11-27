@@ -1,45 +1,46 @@
-<h2 align="center">Small native apps for the Mac</h2>
+<p align="center">
+  <img src="images/profile-banner.webp" width="820" alt="Robert (@rbnmssno) · Small native Mac apps.">
+</p>
 
 <p align="center">
-  They live in the notch, on the Dock and in the menu bar,<br>
-  look at home on macOS and use next to no resources.
+  Lightweight tools for the MacBook notch, the Dock, and the menu bar.
 </p>
 
 <table>
   <tr>
-    <td valign="top" width="50%">
-      <a href="https://github.com/rbnmssno/Monobrow"><img src="images/monobrow-card.png" alt="Monobrow: a player in the MacBook notch with a track, its controls and the volume"></a>
-      <h3><img src="images/monobrow.png" width="26" height="26" align="absmiddle" alt="">&nbsp;<a href="https://github.com/rbnmssno/Monobrow">Monobrow</a></h3>
-      Spotify player for the MacBook notch, with SoundCloud through Wisp.
-      <br><br>
-      <sub><a href="https://github.com/rbnmssno/Monobrow/releases/latest/download/Monobrow.dmg"><b>Download</b></a> · Swift · AppKit · SwiftUI · Core Animation</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rbnmssno/Monobrow"><img src="images/monobrow.png" width="24" height="24" align="absmiddle" alt="">&nbsp; Monobrow</a></h3>
+      <a href="https://github.com/rbnmssno/Monobrow"><img src="images/monobrow-card.png" width="100%" alt="Monobrow showing a track, playback controls, and volume in the MacBook notch"></a>
+      <p>Spotify in the MacBook notch, with SoundCloud through Wisp.</p>
+      <p><a href="https://github.com/rbnmssno/Monobrow/releases/latest/download/Monobrow.dmg"><strong>↓ Download DMG</strong></a><br>
+      <sub>Swift · AppKit · SwiftUI · Core Animation</sub></p>
     </td>
-    <td valign="top" width="50%">
-      <a href="https://github.com/rbnmssno/Wisp"><img src="images/wisp-card.png" alt="Wisp: SoundCloud's Discover page in a Mac window"></a>
-      <h3><img src="images/wisp.png" width="26" height="26" align="absmiddle" alt="">&nbsp;<a href="https://github.com/rbnmssno/Wisp">Wisp</a></h3>
-      SoundCloud for the Mac: a window of its own, media keys, AirPods, no audio ads.
-      <br><br>
-      <sub><a href="https://github.com/rbnmssno/Wisp/releases/latest/download/Wisp.dmg"><b>Download</b></a> · Swift · AppKit · WebKit</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rbnmssno/Wisp"><img src="images/wisp.png" width="24" height="24" align="absmiddle" alt="">&nbsp; Wisp</a></h3>
+      <a href="https://github.com/rbnmssno/Wisp"><img src="images/wisp-card.png" width="100%" alt="Wisp showing the SoundCloud Discover page in a Mac window"></a>
+      <p>A Mac app for SoundCloud with media keys, AirPods, and ad-free audio.</p>
+      <p><a href="https://github.com/rbnmssno/Wisp/releases/latest/download/Wisp.dmg"><strong>↓ Download DMG</strong></a><br>
+      <sub>Swift · AppKit · WebKit</sub></p>
     </td>
   </tr>
   <tr>
-    <td valign="top" width="50%">
-      <a href="https://github.com/rbnmssno/Dockling"><img src="images/dockling-card.png" alt="Dockling: a pixel ghost on the Dock showing a permission request with Allow and Deny"></a>
-      <h3><img src="images/dockling.png" width="26" height="26" align="absmiddle" alt="">&nbsp;<a href="https://github.com/rbnmssno/Dockling">Dockling</a></h3>
-      A pixel pet on the Dock that chats with Claude and keeps an eye on Claude Code.
-      <br><br>
-      <sub><a href="https://github.com/rbnmssno/Dockling/releases/latest/download/Dockling.dmg"><b>Download</b></a> · Swift · AppKit · SwiftUI · Core Animation</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rbnmssno/Dockling"><img src="images/dockling.png" width="24" height="24" align="absmiddle" alt="">&nbsp; Dockling</a></h3>
+      <a href="https://github.com/rbnmssno/Dockling"><img src="images/dockling-card.png" width="100%" alt="Dockling, a pixel ghost on the Dock, showing a Claude Code permission request"></a>
+      <p>A pixel pet on the Dock that chats with Claude and keeps an eye on Claude Code.</p>
+      <p><a href="https://github.com/rbnmssno/Dockling/releases/latest/download/Dockling.dmg"><strong>↓ Download DMG</strong></a><br>
+      <sub>Swift · AppKit · SwiftUI · Core Animation</sub></p>
     </td>
-    <td valign="top" width="50%">
-      <a href="https://github.com/rbnmssno/Pipedown"><img src="images/pipedown-card.png" alt="Pipedown: a menu with a volume slider for two browser tabs and two apps"></a>
-      <h3><img src="images/pipedown.png" width="26" height="26" align="absmiddle" alt="">&nbsp;<a href="https://github.com/rbnmssno/Pipedown">Pipedown</a></h3>
-      A volume slider for every app and every browser tab, in the menu bar.
-      <br><br>
-      <sub><a href="https://github.com/rbnmssno/Pipedown/releases/latest/download/Pipedown.dmg"><b>Download</b></a> · Swift · AppKit · Core Audio</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/rbnmssno/Pipedown"><img src="images/pipedown.png" width="24" height="24" align="absmiddle" alt="">&nbsp; Pipedown</a></h3>
+      <a href="https://github.com/rbnmssno/Pipedown"><img src="images/pipedown-card.png" width="100%" alt="Pipedown showing separate volume sliders for apps and browser tabs"></a>
+      <p>Separate volume controls for apps and browser tabs, right in the menu bar.</p>
+      <p><a href="https://github.com/rbnmssno/Pipedown/releases/latest/download/Pipedown.dmg"><strong>↓ Download DMG</strong></a><br>
+      <sub>Swift · AppKit · Core Audio</sub></p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <sub>All four are free and open source under the MIT license, for macOS 14 or later on Apple silicon (Pipedown needs 14.2).</sub>
+  <sub>Free and open source under the MIT license. Apple silicon · macOS 14+ (14.2+ for Pipedown).</sub>
 </p>
