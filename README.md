@@ -5,18 +5,18 @@
   <img src="images/profile-banner.webp" width="100%" alt="@rbnmssno beside Dockling’s Swift code for choosing an animation. Excerpts from five projects form the number 494, with Dockling tucked into the 9.">
 </picture>
 
-I’m Robert. I design and build software. Some of my favorite projects started with everyday interruptions: reaching for my phone to sign in, hunting down a loud browser tab, or switching windows to see what a coding agent needs.
+## Apps
 
 <details>
 <summary><b>По-русски</b></summary>
 
-Я Роберт, проектирую и разрабатываю приложения. Несколько моих проектов выросли из повседневных мелочей: тянешься за телефоном ради кода входа, ищешь громкую вкладку или переключаешься в другое окно, чтобы узнать, чего ждёт агент.
-
-Ниже — пять приложений с исходниками и готовыми сборками. [Dockling](https://github.com/rbnmssno/Dockling#по-русски) живёт в Dock и показывает, когда Claude или Codex нужен ответ. [Timewick 2FA](https://github.com/rbnmssno/Timewick-2FA#по-русски) держит коды входа на твоём Mac. Для звука есть [Pipedown](https://github.com/rbnmssno/Pipedown#по-русски), для SoundCloud — [Wisp](https://github.com/rbnmssno/Wisp#по-русски), а для управления музыкой из выреза MacBook — [Monobrow](https://github.com/rbnmssno/Monobrow#по-русски).
+- [Dockling](https://github.com/rbnmssno/Dockling#по-русски) — пиксельный питомец в Dock. С ним можно читать сообщения Claude и Codex и отвечать на них.
+- [Timewick 2FA](https://github.com/rbnmssno/Timewick-2FA#по-русски) — офлайн-аутентификатор для Mac. Добавь аккаунт по QR-коду и нажми на цифры, чтобы скопировать код входа.
+- [Pipedown](https://github.com/rbnmssno/Pipedown#по-русски) — микшер в строке меню. Громкость можно менять отдельно для каждого приложения и вкладки браузера.
+- [Wisp](https://github.com/rbnmssno/Wisp#по-русски) — SoundCloud в отдельном окне с поддержкой медиаклавиш и AirPods.
+- [Monobrow](https://github.com/rbnmssno/Monobrow#по-русски) — плеер в вырезе экрана MacBook. Наведи курсор, чтобы увидеть трек или переключить музыку в Spotify и Wisp.
 
 </details>
-
-## Selected projects
 
 <table>
   <tr>
