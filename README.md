@@ -1,6 +1,8 @@
 <picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="images/profile-banner-dark-motion.webp">
   <source media="(prefers-color-scheme: dark)" srcset="images/profile-banner-dark.webp">
-  <img src="images/profile-banner.webp" width="100%" alt="Robert (@rbnmssno), software developer. A folded metal R and five app icons.">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="images/profile-banner-motion.webp">
+  <img src="images/profile-banner.webp" width="100%" alt="@rbnmssno beside Dockling’s Swift code for choosing an animation. Excerpts from five projects form the number 494, with Dockling tucked into the 9.">
 </picture>
 
 I’m Robert. I design and build software. Some of my favorite projects started with everyday interruptions: reaching for my phone to sign in, hunting down a loud browser tab, or switching windows to see what a coding agent needs.
@@ -20,13 +22,13 @@ I’m Robert. I design and build software. Some of my favorite projects started 
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/rbnmssno/Dockling"><img src="images/dockling-card.png" width="100%" alt="Dockling’s pixel ghost on the Dock with a coding agent’s permission request"></a>
-      <h3><a href="https://github.com/rbnmssno/Dockling">Dockling</a></h3>
+      <h3><a href="https://github.com/rbnmssno/Dockling"><img src="images/dockling.png" width="24" height="24" align="middle" alt=""> Dockling</a></h3>
       <p>A pixel pet with a job. Chat with Claude or Codex from the Dock and see when a coding session needs your attention.</p>
       <a href="https://github.com/rbnmssno/Dockling/releases/latest"><b>Get Dockling ↗</b></a> · <a href="https://github.com/rbnmssno/Dockling/blob/main/docs/demo.gif">Watch the demo</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/rbnmssno/Timewick-2FA"><picture><source media="(prefers-color-scheme: dark)" srcset="images/timewick-card.webp"><img src="images/timewick-card-light.webp" width="100%" alt="Three accounts and their expiring sign-in codes in Timewick’s translucent window"></picture></a>
-      <h3><a href="https://github.com/rbnmssno/Timewick-2FA">Timewick 2FA</a></h3>
+      <h3><a href="https://github.com/rbnmssno/Timewick-2FA"><picture><source media="(prefers-color-scheme: dark)" srcset="images/timewick-dark.png"><img src="images/timewick.png" width="24" height="24" align="middle" alt=""></picture> Timewick 2FA</a></h3>
       <p>Scan a Google Authenticator transfer QR and click a code to copy it. Your keys stay on your Mac, ready to use offline.</p>
       <a href="https://github.com/rbnmssno/Timewick-2FA/releases/latest"><b>Get Timewick ↗</b></a>
     </td>
